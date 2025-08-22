@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -10,3 +11,7 @@ Currently, two official plugins are available:
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# movies-search-web
+A React-based movie discovery application with real-time search, detailed information, and responsive design. Built with modern web technologies for seamless browsing of films and series.  Tech Stack: React, Tailwind CSS, OMDB API, Axios
+>>>>>>> 7ca6c9b0b968b11e1eb30039047908d26842c5e6
